@@ -30,6 +30,7 @@ def compare(page, preference, screenshots):
     expect(button(page, "New comparison")).to_be_visible()
     opened_at = monotonic()
     button(page, "New comparison").click()
+    expect(button(page, "Water ratio")).to_have_attribute("aria-pressed", "true")
     second_setting = page.get_by_role("textbox", name="Setting for the second cup")
     second_setting.fill("16")
     expect(button(page, "Start the first cup")).to_be_disabled()
@@ -57,7 +58,8 @@ def compare(page, preference, screenshots):
     expect(page.get_by_test_id("brew-clock")).to_have_text("2:51")
     page.context.set_offline(True)
     button(page, "Finish brew").click()
-    button(page, preference).click()
+    button(page, preference).press("Space")
+    expect(button(page, preference)).to_have_attribute("aria-pressed", "true")
     button(page, "Save tasting result").click()
     expected_title = {"First cup": "First recipe saved", "Second cup": "Second recipe saved", "No difference": "No difference"}
     expect(page.get_by_role("heading", name=expected_title[preference])).to_be_visible()

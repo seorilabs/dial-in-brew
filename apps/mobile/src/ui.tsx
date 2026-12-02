@@ -1,5 +1,5 @@
 import React from "react";
-import { Pressable, StyleSheet, Text, TextInput, useColorScheme, View } from "react-native";
+import { Platform, Pressable, StyleSheet, Text, TextInput, useColorScheme, View } from "react-native";
 
 const light = {
   background: "#F3F5F4", surface: "#FFFFFF", ink: "#1F2A29", muted: "#556360",
@@ -49,8 +49,10 @@ export function Button({ label, onPress, variant = "primary", selected, disabled
 }) {
   const p = usePalette();
   const primary = variant === "primary";
+  const webSelection = Platform.OS === "web" && selected !== undefined ? { "aria-pressed": selected } : {};
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled, selected }}
+    <Pressable {...webSelection} accessibilityRole="button" accessibilityLabel={label}
+      accessibilityState={{ disabled, selected }}
       onPress={onPress} disabled={disabled}
       style={({ pressed }) => ({
         minHeight: 48, minWidth: 48, justifyContent: "center", alignItems: "center",
