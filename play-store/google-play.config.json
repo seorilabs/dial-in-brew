@@ -5,17 +5,17 @@
   "defaultLanguage": "en-US",
   "appName": {
     "en": "Dial-In Brew",
-    "ko": "확정 필요"
+    "ko": "Dial-In Brew"
   },
   "contact": {
     "email": "cs@seorilabs.com",
     "website": "https://www.seorilabs.com"
   },
-  "privacyPolicyUrl": "https://www.seorilabs.com/privacy/",
+  "privacyPolicyUrl": "https://www.seorilabs.com/en/apps/dial-in-brew/privacy/",
   "monetization": {
     "playBilling": false,
     "ads": true,
-    "adNetwork": "AdMob + Open Bidding Mediation",
+    "adNetwork": "Google AdMob",
     "umpConsent": true
   },
   "release": {
@@ -26,5 +26,86 @@
     "dataSafety": "확정 필요",
     "contentRating": "확정 필요",
     "targetAudience": "18+"
+  },
+  "appType": "app",
+  "freeOrPaid": "free",
+  "contactEmail": "cs@seorilabs.com",
+  "contactWebsite": "https://www.seorilabs.com",
+  "storeListing": {
+    "appName": {
+      "en-US": "Dial-In Brew",
+      "ko-KR": "Dial-In Brew",
+      "ja-JP": "Dial-In Brew",
+      "de-DE": "Dial-In Brew",
+      "fr-FR": "Dial-In Brew",
+      "es-ES": "Dial-In Brew",
+      "pt-BR": "Dial-In Brew",
+      "it-IT": "Dial-In Brew",
+      "nl-NL": "Dial-In Brew",
+      "pl-PL": "Dial-In Brew",
+      "tr-TR": "Dial-In Brew",
+      "id": "Dial-In Brew",
+      "vi": "Dial-In Brew",
+      "zh-CN": "Dial-In Brew",
+      "zh-TW": "Dial-In Brew"
+    },
+    "shortDescription": {
+      "en-US": "Compare two pour-over brews and save the recipe you prefer.",
+      "ko-KR": "핸드드립 두 잔을 비교하고 마음에 드는 레시피를 저장하세요.",
+      "ja-JP": "ハンドドリップの二杯を比べて、好みのレシピを保存。",
+      "de-DE": "Vergleiche zwei Filterkaffees und speichere dein bevorzugtes Rezept.",
+      "fr-FR": "Comparez deux cafés filtre et gardez votre recette préférée.",
+      "es-ES": "Compara dos cafés de filtro y guarda tu receta favorita.",
+      "pt-BR": "Compare dois cafés coados e salve a receita que preferir.",
+      "it-IT": "Confronta due caffè filtro e salva la tua ricetta preferita.",
+      "nl-NL": "Vergelijk twee filterkoffies en bewaar je favoriete recept.",
+      "pl-PL": "Porównaj dwie kawy przelewowe i zapisz ulubiony przepis.",
+      "tr-TR": "İki filtre kahveyi karşılaştırın ve tercih ettiğiniz tarifi kaydedin.",
+      "id": "Bandingkan dua seduhan kopi filter dan simpan resep pilihan Anda.",
+      "vi": "So sánh hai tách cà phê lọc và lưu công thức bạn thích.",
+      "zh-CN": "对比两杯手冲咖啡，保存你喜欢的配方。",
+      "zh-TW": "比較兩杯手沖咖啡，儲存你喜歡的配方。"
+    },
+    "fullDescription": {
+      "en-US": "Change one setting between two pour-over cups: water ratio, temperature or grind. Follow the timer and cumulative water targets for each pour. Taste both cups, save the result and brew the preferred recipe again. Brew records stay on your device, and the timer works offline.",
+      "ko-KR": "물 비율, 온도, 분쇄도 중 한 가지를 바꿔 두 잔을 내려 보세요. 타이머가 단계별 시각과 목표 누적 물 무게를 보여 줍니다. 두 잔을 맛본 결과를 기록하고 좋아하는 레시피를 다시 사용하세요. 추출 기록은 기기에 저장되며 타이머는 오프라인으로 작동합니다.",
+      "ja-JP": "湯の比率、温度、挽き目の一つだけを変えて二杯を淹れます。タイマーで注ぐ時刻と累計湯量を確認できます。試飲の結果を保存し、好みのレシピでまた淹れましょう。記録は端末に保存され、タイマーはオフラインでも使えます。",
+      "de-DE": "Ändere Wasserverhältnis, Temperatur oder Mahlgrad zwischen zwei Tassen. Der Timer zeigt die Aufgusszeiten und die gesamte Wassermenge pro Schritt. Verkoste beide Tassen, speichere das Ergebnis und brühe dein bevorzugtes Rezept erneut. Die Aufzeichnungen bleiben auf dem Gerät. Der Timer funktioniert offline.",
+      "fr-FR": "Changez le ratio d’eau, la température ou la mouture entre deux tasses. Le minuteur indique quand verser et le poids d’eau cumulé à atteindre. Goûtez les deux tasses, notez le résultat et refaites votre recette préférée. L’historique reste sur l’appareil et le minuteur fonctionne hors ligne.",
+      "es-ES": "Cambia la proporción de agua, la temperatura o la molienda entre dos tazas. El temporizador muestra cuándo verter y el peso acumulado de agua de cada paso. Prueba las dos tazas, guarda el resultado y repite tu receta preferida. El historial se guarda en el dispositivo y el temporizador funciona sin conexión.",
+      "pt-BR": "Mude a proporção de água, a temperatura ou a moagem entre duas xícaras. O cronômetro indica quando despejar e o peso acumulado de água em cada etapa. Prove as duas xícaras, guarde o resultado e repita sua receita preferida. O histórico fica no aparelho e o cronômetro funciona sem internet.",
+      "it-IT": "Cambia rapporto con l’acqua, temperatura o macinatura tra due tazze. Il timer indica quando versare e il peso totale d’acqua da raggiungere. Assaggia entrambe le tazze, salva il risultato e ripeti la ricetta che preferisci. La cronologia resta sul dispositivo e il timer funziona offline.",
+      "nl-NL": "Wijzig de waterverhouding, temperatuur of maalstand tussen twee koppen. De timer toont de schenktijden en het totale watergewicht per stap. Proef beide koppen, bewaar het resultaat en zet je favoriete recept opnieuw. De geschiedenis blijft op je toestel en de timer werkt offline.",
+      "pl-PL": "Zmień proporcję wody, temperaturę lub stopień mielenia między dwiema filiżankami. Minutnik pokazuje czas i łączną masę wody dla każdego etapu. Spróbuj obu kaw, zapisz wynik i ponownie zaparz według ulubionego przepisu. Historia zostaje na urządzeniu, a minutnik działa offline.",
+      "tr-TR": "İki fincan arasında su oranını, sıcaklığı veya öğütmeyi değiştirin. Zamanlayıcı döküş zamanını ve her adımın toplam su ağırlığını gösterir. İki fincanı tadın, sonucu kaydedin ve tercih ettiğiniz tarifi yeniden demleyin. Kayıtlar cihazda kalır ve zamanlayıcı çevrimdışı çalışır.",
+      "id": "Ubah satu hal di antara dua cangkir: rasio air, suhu, atau gilingan. Pengatur waktu menampilkan jadwal tuang dan target berat air kumulatif tiap langkah. Cicipi kedua cangkir, simpan hasilnya, lalu seduh resep pilihan Anda lagi. Riwayat disimpan di perangkat dan pengatur waktu bekerja secara offline.",
+      "vi": "Đổi tỷ lệ nước, nhiệt độ hoặc độ xay giữa hai tách. Hẹn giờ cho biết lúc rót và khối lượng nước tích lũy ở từng bước. Nếm cả hai tách, lưu kết quả và pha lại công thức bạn thích. Lịch sử ở trên thiết bị và hẹn giờ hoạt động khi không có mạng.",
+      "zh-CN": "在两杯手冲中只改变粉水比、水温或研磨度。计时器显示每次注水的时间和累计目标水重。品尝两杯咖啡，保存结果，并再次使用喜欢的配方。冲煮记录保存在设备上，计时器可离线使用。",
+      "zh-TW": "在兩杯手沖中只改變粉水比、水溫或研磨度。計時器會顯示每次注水的時間和累計目標水重。品嚐兩杯咖啡，儲存結果，再用喜歡的配方沖煮。沖煮紀錄保存在裝置上，計時器可離線使用。"
+    }
+  },
+  "assets": {
+    "playIcon": "play-store/assets/icon-512.png",
+    "featureGraphic": "play-store/assets/feature-graphic-1024x500.png",
+    "phoneScreenshots": [
+      "play-store/screenshots/phone/compare.png",
+      "play-store/screenshots/phone/timer.png",
+      "play-store/screenshots/phone/result.png"
+    ],
+    "sevenInchTabletScreenshots": [
+      "play-store/screenshots/tablet-7/timer.png",
+      "play-store/screenshots/tablet-7/result.png"
+    ],
+    "tenInchTabletScreenshots": [
+      "play-store/screenshots/tablet-10/timer.png",
+      "play-store/screenshots/tablet-10/result.png"
+    ]
+  },
+  "contentDeclarations": {
+    "dataSafety": "확정 필요",
+    "contentRating": "확정 필요",
+    "targetAudience": "adult-18-plus",
+    "ads": "yes",
+    "koreaDistribution": "yes"
   }
 }

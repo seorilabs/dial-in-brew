@@ -17,7 +17,7 @@ const config: ExpoConfig = {
     package: ANDROID_PACKAGE,
     adaptiveIcon: {
       foregroundImage: "./assets/adaptive-icon.png",
-      backgroundColor: "#0F172A",
+      backgroundColor: "#256873",
     },
     blockedPermissions: [
       "android.permission.RECORD_AUDIO",
@@ -35,7 +35,7 @@ const config: ExpoConfig = {
     },
   },
   plugins: createSeoriExpoPlugins({
-    splashBackgroundColor: "#0F172A",
+    splashBackgroundColor: "#F3F5F4",
     splashImage: "./assets/splash-icon.png",
     adMobAndroidAppId: process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID,
     adMobIosAppId: process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID,
@@ -43,7 +43,7 @@ const config: ExpoConfig = {
   extra: {
     appSlug: APP_SLUG,
     privacyPolicyUrl:
-      process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || "https://www.seorilabs.com/privacy/",
+      process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || "https://www.seorilabs.com/apps/dial-in-brew/privacy/",
     supportEmail: "cs@seorilabs.com",
   },
 };

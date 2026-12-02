@@ -1,9 +1,8 @@
-# Google Play 출시 원장
+# Google Play 출시
 
-- 소유 개발자 계정: `Seolee Apps` (`wellknowngeek@gmail.com`, ID `5547060480954653351`)
-- 패키지명: `확정 필요`
-- 수익화: 무료 배포, Play Billing 없음, AdMob 광고 있음(`ads: true`)
-- 개인정보처리방침 URL: `https://www.seorilabs.com/privacy/` (앱 전용 정책이 필요하면 `/apps/<slug>/privacy/` 배포 후 HTTP 200 확인)
-- 연락처 이메일: `cs@seorilabs.com`
-- 데이터 안전(Data Safety): 계정 수집 없음, 온디바이스 로컬 저장 + 전체 삭제 경로 제공, Google Mobile Ads SDK의 기기·광고 ID·진단 정보 수집/공유 신고
-- 자동 업로드: `.github/workflows/deploy-google-play.yml` (`ubuntu-latest` + WIF keyless + `scripts/prepare-native.mjs`)
+- 앱 `Dial-In Brew`, 패키지 `com.seorilabs.dialinbrew`
+- Seolee Apps 개발자 ID `5547060480954653351`, 일반 앱, 무료, AdMob 배너 있음
+- [영어 개인정보처리방침](https://www.seorilabs.com/en/apps/dial-in-brew/privacy/) · [한국어 개인정보처리방침](https://www.seorilabs.com/apps/dial-in-brew/privacy/)
+- 연락처 `cs@seorilabs.com`
+- 콘텐츠 등급과 Data Safety는 실제 서명 후보의 SDK 및 Console 입력값으로 확인한다. 레시피·시음·언어 데이터는 기기에 저장하며, 가입과 서버 저장은 없다. Google Mobile Ads SDK가 IP 주소, 앱과 광고 상호작용, 진단과 식별자를 광고·측정·부정 이용 방지 등에 처리할 수 있다. [Google Mobile Ads 데이터 공개](https://developers.google.com/admob/android/privacy/play-data-disclosure)
+- 스토어 문구와 등록 이미지는 [Play 설정](../../play-store/google-play.config.json)을 사용한다. 스크린샷은 동일 RN 화면의 개발 렌더에서 캡처했다.

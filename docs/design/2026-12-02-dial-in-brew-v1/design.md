@@ -1,7 +1,9 @@
 # Dial-In Brew 첫 출시 설계
 
 - 설계 ID `2026-12-02-dial-in-brew-v1`, 버전 `v1`
-- 상태 사람 검토 대기
+- 상태 승인. 2026-12-02 사용자 답변 “승인”.
+- 승인 커밋 `77eb512f674662f7ab477cf19e0ca27bbbf09d06`
+- 실행 이슈 [#1](https://github.com/seorilabs/dial-in-brew/issues/1).
 - 제품 기획 승인 2026-12-02, 후보와 Google Play 공개 범위를 선택한 뒤 “Please implement the plan.”
 - 구현 승인 범위는 이 설계와 같은 커밋의 [테스트 계획](test-plan.json)으로 기록한다.
 
