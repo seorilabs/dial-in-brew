@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "features": [
+    {
+      "id": "comparison-setup",
+      "core": true
+    },
+    {
+      "id": "guided-pour-timer",
+      "core": true,
+      "foundation": true,
+      "paths": ["apps/mobile/src/platform/keep-awake.*"]
+    },
+    {
+      "id": "taste-and-repeat",
+      "core": true
+    },
+    {
+      "id": "local-storage-and-recovery",
+      "core": true,
+      "foundation": true,
+      "paths": ["apps/mobile/src/platform/brew-storage.*"]
+    },
+    {
+      "id": "startup-localization-and-settings",
+      "core": false
+    },
+    {
+      "id": "history-banner-and-consent",
+      "core": false,
+      "foundation": true,
+      "paths": ["apps/mobile/src/platform/ads.*", "apps/mobile/app.config.ts"]
+    }
+  ]
+}

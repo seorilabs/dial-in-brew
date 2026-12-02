@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "level": "L3",
+  "baseline": null,
+  "changedFeatures": [
+    "comparison-setup",
+    "guided-pour-timer",
+    "taste-and-repeat",
+    "local-storage-and-recovery",
+    "startup-localization-and-settings",
+    "history-banner-and-consent"
+  ],
+  "environments": ["dev"],
+  "redesign": true,
+  "foundationRerun": false,
+  "floorOverrides": [],
+  "release": {
+    "markets": ["google-play"],
+    "until": "public",
+    "rollout": 1
+  }
+}
