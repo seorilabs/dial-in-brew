@@ -1,11 +1,9 @@
-# 릴리즈 체크리스트
+# 첫 출시 확인
 
-- [ ] `pnpm run init:app`으로 slug·앱 이름·패키지명 치환 완료
-- [ ] 제품 전용 아이콘(`icon.png`, `adaptive-icon.png`)과 스플래시(`splash-icon.png`) 교체 완료
-- [ ] 스타터 `App.tsx`를 제품 고유 UI·도메인 로직으로 완전 교체(기존 사내 앱과 독립된 화면·구조 확인)
-- [ ] 15개 언어 번역 키 및 스토어 ASO 문구(제목 30자·짧은 설명 80자·전체 설명 4,000자) 검수 완료
-- [ ] `pnpm run check` 및 `pnpm run check:release` 통과
-- [ ] `apps/mobile` 개발 빌드에서 테스트 광고(배너·전면·보상형·App Open) 및 UMP 동의·백업·전체 삭제 동작 확인
-- [ ] GitHub `google-play` Environment Secret(업로드 키스토어) 및 Repository Variables(WIF·실운영 AdMob ID) 등록
-- [ ] Play Console에서 대상 계정(`5547060480954653351`) 신원 인증 및 앱 생성 상태 readback 확인
-- [ ] `Initialize Release Version Ledger` → `Release Tag` → `Deploy Google Play` 순으로 AAB 업로드 및 내부 테스트 확인
+- [x] 제품 식별자, 앱 아이콘과 스플래시, RN 화면·도메인 로직
+- [x] 앱 UI·스토어 설명 15개 언어와 이미지 후보
+- [ ] 서명 후보 SHA의 정적 검사 및 L3 전체 회귀, 독립 화면 검수 3회
+- [ ] Play Console Seolee Apps 계정·대상 앱, 개인정보처리방침 200, Data Safety·IARC·대상 연령·광고 포함 정보
+- [ ] GitHub `google-play` 환경의 업로드 서명, WIF, 운영 AdMob과 Android AAB 빌드
+- [ ] Play 내부 테스트 읽기 확인. 별도 기기 승인 범위에서 Play 설치, 실제 배너·동의, 저장 복구와 화면 켜짐 확인
+- [ ] 중앙 검증, 심사 제출, 승인, 공개 버전 동작 확인
