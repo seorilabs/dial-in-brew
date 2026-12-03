@@ -23,8 +23,8 @@
     "artifact": "apps/mobile/android/app/build/outputs/bundle/release/app-release.aab"
   },
   "policy": {
-    "dataSafety": "확정 필요",
-    "contentRating": "확정 필요",
+    "dataSafety": "saved-in-play-console",
+    "contentRating": "iarc-submitted-in-play-console",
     "targetAudience": "18+"
   },
   "appType": "app",
@@ -102,8 +102,8 @@
     ]
   },
   "contentDeclarations": {
-    "dataSafety": "확정 필요",
-    "contentRating": "확정 필요",
+    "dataSafety": "saved-in-play-console",
+    "contentRating": "iarc-submitted-in-play-console",
     "targetAudience": "adult-18-plus",
     "ads": "yes",
     "koreaDistribution": "yes"
