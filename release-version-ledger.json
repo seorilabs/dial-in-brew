@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "release": {
+    "lastTag": null,
+    "lastSourceSha": null,
+    "marketingVersion": null
+  },
+  "android": {
+    "authority": "github-ledger",
+    "lastVersionCode": 0,
+    "legacyFallbackSealed": false
+  },
+  "ios": {
+    "authority": "xcode-cloud",
+    "lastObservedBuildNumber": null,
+    "lastObservedTag": null
+  },
+  "provenance": {
+    "initializedAt": "2026-12-03T00:33:35Z",
+    "initializedBy": "release-version-ledger-init-v1",
+    "initializedFromWorkflowSha": "1cdd58de05251bfaff167b42177a582bb5480b64",
+    "authorityRevision": "26721fdbf3cdde6da01b8af05f7d867bfe71a40e7180f1bc1f6c903df4aa9422",
+    "baseline": {
+      "androidVersionCode": 0,
+      "rule": "max-of-verified-sources",
+      "sources": [
+        {
+          "kind": "google-play-bundles-list",
+          "androidVersionCode": 0,
+          "packageName": "com.seorilabs.dialinbrew",
+          "observedAt": "2026-12-03T00:32:00Z",
+          "evidenceDigest": "sha256:aa95b59273bb56a5e1003807427d8dd84dfda7081352a2e08e79f8637208001c"
+        }
+      ]
+    }
+  }
+}
