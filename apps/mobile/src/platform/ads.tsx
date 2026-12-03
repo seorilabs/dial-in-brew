@@ -1,4 +1,5 @@
 import React from "react";
+import { Platform } from "react-native";
 import { AnchoredBanner } from "@seorilabs/app-mobile-kit";
 
 export interface HistoryBannerProps {
@@ -8,6 +9,15 @@ export interface HistoryBannerProps {
 }
 
 export function HistoryBanner(props: HistoryBannerProps) {
-  const hasReleaseUnit = Boolean(process.env.EXPO_PUBLIC_ADMOB_ANDROID_BANNER_ID?.trim());
-  return <AnchoredBanner {...props} canRequestAds={props.canRequestAds && (__DEV__ || hasReleaseUnit)} />;
+  const releaseUnitId = (Platform.OS === "ios"
+    ? process.env.EXPO_PUBLIC_ADMOB_IOS_BANNER_ID
+    : process.env.EXPO_PUBLIC_ADMOB_ANDROID_BANNER_ID)?.trim();
+
+  return (
+    <AnchoredBanner
+      {...props}
+      canRequestAds={props.canRequestAds && (__DEV__ || Boolean(releaseUnitId))}
+      unitId={__DEV__ ? undefined : releaseUnitId}
+    />
+  );
 }
