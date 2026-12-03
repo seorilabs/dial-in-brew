@@ -8,6 +8,13 @@ export interface HistoryBannerProps {
 }
 
 export function HistoryBanner(props: HistoryBannerProps) {
-  const hasReleaseUnit = Boolean(process.env.EXPO_PUBLIC_ADMOB_ANDROID_BANNER_ID?.trim());
-  return <AnchoredBanner {...props} canRequestAds={props.canRequestAds && (__DEV__ || hasReleaseUnit)} />;
+  const releaseUnitId = process.env.EXPO_PUBLIC_ADMOB_ANDROID_BANNER_ID?.trim();
+
+  return (
+    <AnchoredBanner
+      {...props}
+      canRequestAds={props.canRequestAds && (__DEV__ || Boolean(releaseUnitId))}
+      unitId={__DEV__ ? undefined : releaseUnitId}
+    />
+  );
 }
